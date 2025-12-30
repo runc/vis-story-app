@@ -1,0 +1,11 @@
+node_modules
+.turbo
+dist
+dist-ssr
+.DS_Store
+
+.env
+.env.*.local
+
+coverage
+
